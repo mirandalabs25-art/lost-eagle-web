@@ -1,3 +1,5 @@
 produccion/
 *.log
 capturas/
+# grabaciones de revisión de las betas (no son parte de la web)
+beta/grabaciones/

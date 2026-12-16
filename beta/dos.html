@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beta 2 · Planeta · Lost Eagle</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.">
+<meta property="og:title" content="Lost Eagle: Experience the Planet. Protect What Matters.">
+<meta property="og:description" content="Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/img/machu-picchu-amplia.webp">
+<!-- REVISAR: canonical y og:url cuando se sepa dónde vivirá la página (lost-eagle.com, subdominio o dominio nuevo) -->
+<link rel="icon" href="../assets/img/logo-pie.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Tipografía de la marca: su web usa Futura PT (títulos) y Proxima Nova (texto) por Adobe Fonts (kit cnf2sak).
+     REVISAR: al publicar en lost-eagle.com, agregar su kit (<link rel="stylesheet" href="https://use.typekit.net/cnf2sak.css">)
+     y se usan las originales. Mientras tanto: Jost (equivalente libre de Futura) y Figtree. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/vendor/lenis.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="css/beta.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Lost Eagle Studios",
+  "legalName": "Lost Eagle Studios LLC",
+  "description": "Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.",
+  "url": "https://lost-eagle.com",
+  "logo": "https://lost-eagle.com/wp-content/uploads/2020/06/footer-logo.png",
+  "slogan": "Experience the Planet. Protect What Matters.",
+  "founder": { "@type": "Person", "name": "Luke Farrer" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Boston", "addressRegion": "MA", "addressCountry": "US" },
+  "sameAs": [
+    "https://www.instagram.com/losteaglestudios/",
+    "https://www.facebook.com/Lost-Eagle-Studios-109590774133790/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is Lost Eagle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is it CGI?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Nothing is faked and there is no CGI. Laser scanners, drones and cameras build organic 3D models of real places, and real photos and video are mapped onto them."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do people watch it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In a VR headset, one person at a time, or on an HD screen with a controller for classrooms, conferences and groups."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where have you captured?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On three continents: Claustral Canyon in Australia; Horseshoe Bend and New Hampshire in the United States; and Machu Picchu, Choquequirao, Pisac and the Amazon in Peru."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#contact">Skip to contact form</a>
+
+<!-- Cabecera flotante: píldora de vidrio; en celular, botón de menú (beta) -->
+<header class="top" id="top-bar">
+  <nav class="top__pill" aria-label="Main">
+    <a href="#inicio" class="brand"><img src="../assets/img/logo-blanco.png" alt="Lost Eagle" width="103" height="34"></a>
+    <span class="top__links">
+      <a href="#places">Places</a>
+      <a href="#mission">Mission</a>
+      <a href="#process">How we capture</a>
+      <a href="#story">Our story</a>
+    </span>
+    <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+  <a href="#contact" class="top__cta">Talk to our team</a>
+</header>
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="#places">Places</a>
+  <a href="#mission">Mission</a>
+  <a href="#process">How we capture</a>
+  <a href="#story">Our story</a>
+  <a href="#faq">Questions</a>
+  <a href="#contact">Talk to our team</a>
+</nav>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<!-- Portada Beta 2: el planeta gira, se acerca a cada lugar y se abre a su video real. -->
+<div class="hero hero--planeta" id="inicio" aria-label="Places captured by Lost Eagle">
+  <div class="hp__sky" aria-hidden="true"></div>
+  <div class="hp__glow" aria-hidden="true"></div>
+  <canvas id="gl" class="hp__canvas" aria-hidden="true"></canvas>
+  <div class="hp__portal">
+    <figure class="hslide is-on"><video muted loop playsinline preload="auto" poster="media/costa-rica.jpg" src="media/costa-rica.mp4" aria-label="A waterfall in the Costa Rican rainforest"></video></figure>
+    <figure class="hslide"><video muted loop playsinline preload="auto" poster="media/borneo.jpg" src="media/borneo.mp4" aria-label="A giant cave opening in Borneo"></video></figure>
+    <figure class="hslide"><img src="../assets/img/horseshoe-bend.webp" alt="Horseshoe Bend seen from the air"></figure>
+    <figure class="hslide"><video muted loop playsinline preload="metadata" poster="media/zion.jpg" src="media/zion.mp4" aria-label="Red canyon walls over a green river in Zion"></video></figure>
+    <figure class="hslide"><video muted loop playsinline preload="metadata" poster="media/palcoyo.jpg" src="media/palcoyo.mp4" aria-label="Rock spires above colored mountains"></video></figure>
+    <figure class="hslide"><video muted loop playsinline preload="metadata" poster="media/california-beach.jpg" src="media/california-beach.mp4" aria-label="Waves breaking on dark rocks on the California coast"></video></figure>
+  </div>
+  <div class="hp__ring" aria-hidden="true"></div>
+  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="hero__frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hero__ui">
+    <div class="hero__copy"><p class="hero__chip"><i aria-hidden="true"></i>Real places · No CGI</p><h1><span class="line"><span>Experience the Planet.</span></span><span class="line line--green"><span>Protect What Matters.</span></span></h1><p class="hero__desc">Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.</p><div class="hero__actions"><a class="btn" href="#contact">Talk to our team <span aria-hidden="true" class="btn__arrow"></span></a><a class="btn btn--ghost" href="#places">Explore the places</a></div></div>
+    <div class="hp__lugar" aria-hidden="true"><span>01 / 06</span><strong>Costa Rica</strong><em>Central America</em></div>
+    <div class="hud" aria-live="off">
+      <p class="hud__now"><span class="hud__count">01 / 06</span><strong class="hud__name">Costa Rica</strong><span class="hud__where">Central America</span></p>
+      <div class="hp__dots" role="group" aria-label="Choose a place"><button type="button" aria-label="Go to Costa Rica" aria-current="true"></button><button type="button" aria-label="Go to Borneo"></button><button type="button" aria-label="Go to Horseshoe Bend"></button><button type="button" aria-label="Go to Zion"></button><button type="button" aria-label="Go to Palcoyo"></button><button type="button" aria-label="Go to California beach"></button></div>
+    </div>
+    <div class="hero__foot"><p class="hero__lockup">Experience. Connect. Protect.</p><span class="hero__rule" aria-hidden="true"><span class="hero__bar"></span></span><button class="hero__pause" type="button" aria-pressed="false" aria-label="Pause the animation"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><a class="hero__scroll" href="#places">Scroll <span class="mouse" aria-hidden="true"></span></a></div>
+  </div>
+</div>
+
+<div class="hero-space" aria-hidden="true"></div>
+
+<!-- Globo 3D con sus lugares (efecto firma, G03): el globo queda fijo y gira hasta cada lugar mientras pasan sus tarjetas.
+     Coordenadas aproximadas a nivel región (no se muestran como dato). La Amazonía no lleva punto: no hay ubicación exacta. -->
+<section class="globe" id="places" aria-labelledby="places-title">
+  <div class="globe__bg"><div class="globe__sky"></div></div>
+  <div class="globe__inner">
+    <div class="globe__stage" aria-hidden="true">
+      <canvas id="globo"></canvas>
+    </div>
+    <div class="globe__content">
+      <header class="globe__head">
+        <p class="label label--light">Places</p>
+        <h2 id="places-title">Experience the world we thought we'd lost.</h2>
+        <p class="globe__sub">Real places, captured by our team on three continents. Nothing is faked and there is no CGI.</p>
+        <nav class="globe__index" aria-label="Jump to a place"><a href="#lugar-0">Claustral</a><a href="#lugar-1">Horseshoe Bend</a><a href="#lugar-2">New Hampshire</a><a href="#lugar-3">Flume Gorge</a><a href="#lugar-4">Machu Picchu</a><a href="#lugar-5">Choquequirao</a><a href="#lugar-6">Pisac</a><a href="#lugar-7">Amazon</a></nav>
+      </header>
+      <ol class="places" role="list">
+        <li class="place" data-lat="-33.55" data-lon="150.35" id="lugar-0"><div class="place__card"><img src="../assets/img/claustral-canyon.webp" alt="Light falling into Claustral Canyon" loading="lazy"><div class="place__txt"><h3>Claustral Canyon</h3><p class="card__where">Blue Mountains, Australia</p><p>Our first laser scan, funded on Kickstarter in 2013 and now exhibited at the Govetts Leap Visitor Centre.</p></div></div></li>
+        <li class="place" data-lat="36.88" data-lon="-111.51" id="lugar-1"><div class="place__card"><img src="../assets/img/horseshoe-bend.webp" alt="Horseshoe Bend seen from the air" loading="lazy"><div class="place__txt"><h3>Horseshoe Bend</h3><p class="card__where">Arizona, United States</p><p>The Colorado River's great bend, captured from the air.</p></div></div></li>
+        <li class="place" data-lat="43.9" data-lon="-71.6" id="lugar-2"><div class="place__card"><img src="../assets/img/new-hampshire-rio.webp" alt="A misty river in a New Hampshire forest" loading="lazy"><div class="place__txt"><h3>Getting Lost in Nature with Luke</h3><p class="card__where">New Hampshire, United States</p><p>Shortlisted by AIXR for VR Experience of the Year.</p></div></div></li>
+        <li class="place" data-lat="44.1" data-lon="-71.68" id="lugar-3"><div class="place__card"><img src="../assets/img/flume-gorge.webp" alt="Flume Gorge in winter" loading="lazy"><div class="place__txt"><h3>Flume Gorge in Winter</h3><p class="card__where">New Hampshire, United States</p><p>A narrow granite gorge in the White Mountains, under snow.</p></div></div></li>
+        <li class="place" data-lat="-13.16" data-lon="-72.55" id="lugar-4"><div class="place__card"><img src="../assets/img/machu-picchu-templo-del-sol.webp" alt="The Temple of the Sun at Machu Picchu" loading="lazy"><div class="place__txt"><h3>Machu Picchu</h3><p class="card__where">Cusco, Peru</p><p>Filmed without tourists in 2021, directed remotely from Boston.</p></div></div></li>
+        <li class="place" data-lat="-13.39" data-lon="-72.87" id="lugar-5"><div class="place__card"><img src="../assets/img/choquequirao.webp" alt="Stone walls of Choquequirao" loading="lazy"><div class="place__txt"><h3>Choquequirao</h3><p class="card__where">Cusco, Peru</p><p>The hidden Machu Picchu, four days away on foot.</p></div></div></li>
+        <li class="place" data-lat="-13.42" data-lon="-71.85" id="lugar-6"><div class="place__card"><img src="../assets/img/pisac.webp" alt="Inca terraces of Pisac" loading="lazy"><div class="place__txt"><h3>Pisac</h3><p class="card__where">Sacred Valley, Peru</p><p>Inca terraces above the Sacred Valley.</p></div></div></li>
+        <li class="place" data-lat="-9.5" data-lon="-74.5" data-sin-punto id="lugar-7"><div class="place__card"><img src="../assets/img/amazonia.webp" alt="Flooded forest in the Peruvian Amazon" loading="lazy"><div class="place__txt"><h3>The Amazon</h3><p class="card__where">Peru</p><p>Flooded forest, seen from above the canopy.</p></div></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<main class="content">
+
+  <section class="mission" id="mission" aria-labelledby="mission-title">
+    <img class="mission__mist" src="../assets/img/machu-picchu-templo-del-sol.webp" alt="" loading="lazy">
+    <div class="wrap mission__inner">
+      <h2 id="mission-title" class="label">Our mission</h2>
+      <p class="reveal-words">We create powerful immersive experiences of the most unexplored and vulnerable parts of the planet. They carry you through awe, deep connection and care for nature, and awaken a strong desire to protect it at all costs.</p>
+      <h3 class="mission__big">Turn Connection into Conservation.</h3>
+      <ol class="beats" role="list">
+        <li>
+          <div class="beats__img"><img src="../assets/img/canon-musgo.webp" alt="Moss-covered canyon walls" loading="lazy"></div>
+          <div><h4>Experience</h4><p>Fly through real places, modeled in 3D and mapped with photos and video. Everything you see was there.</p></div>
+        </li>
+        <li>
+          <div class="beats__img"><img src="../assets/img/perolniyoc.webp" alt="Perolniyoc waterfall in the Sacred Valley" loading="lazy"></div>
+          <div><h4>Connect</h4><p>Stand where few people will ever stand, close enough to build a personal bond with the place.</p></div>
+        </li>
+        <li>
+          <div class="beats__img"><img src="../assets/img/machu-picchu-terrazas.webp" alt="Terraces of Machu Picchu" loading="lazy"></div>
+          <div><h4>Protect</h4><p>People protect what they love. Our experiences help conservation teams, schools and funders make others care.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="eagle" aria-labelledby="eagle-title">
+    <img class="eagle__img" src="../assets/img/aguila-niebla.webp" alt="An eagle flying over misty cliffs" loading="lazy">
+    <div class="eagle__copy">
+      <h2 id="eagle-title">Visit Earth's wildest places. <span>Leave no footprint.</span></h2>
+      <p>Access to remote and fragile places without the travel emissions.</p>
+    </div>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-title">
+    <div class="process__media" aria-hidden="true">
+      <img class="is-on" src="../assets/img/equipo-claustral.webp" alt="" loading="lazy">
+      <img src="../assets/img/equipo-captura.webp" alt="" loading="lazy">
+      <img src="../assets/img/camara-360.webp" alt="" loading="lazy">
+    </div>
+    <div class="process__body">
+      <p class="label">The EagleVision&trade; process</p>
+      <h2 id="process-title">Every branch, twig, rock and wall, modeled in 3D.</h2>
+      <ol class="steps" role="list">
+        <li class="step is-on" data-step="0" tabindex="0"><span class="step__n">1</span><div><h3>Plan and capture</h3><p>We scan and film on location, often with local partners, from slot canyons to Inca cities.</p></div></li>
+        <li class="step" data-step="1" tabindex="0"><span class="step__n">2</span><div><h3>Edit and optimize</h3><p>Laser scans become organic 3D models, mapped with real photos and video at a resolution 360° cameras can't reach.</p></div></li>
+        <li class="step" data-step="2" tabindex="0"><span class="step__n">3</span><div><h3>Publish and support</h3><p>The finished place goes to headsets and screens, ready to fly through, and is kept up to date.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="wrap story__grid">
+      <div class="story__intro">
+        <p class="label">Our story</p>
+        <h2 id="story-title">Pioneers of VR experiences.</h2>
+        <p>Lost Eagle was founded by Luke Farrer, who left a career in law for computer graphics engineering. The studio is based in Boston and captures places from Australia to the Andes.</p>
+      </div>
+      <figure class="founder">
+        <img src="../assets/img/luke-farrer.webp" alt="Luke Farrer with a laser scanner" loading="lazy">
+        <figcaption><strong>Luke Farrer</strong>Founder, Lost Eagle</figcaption>
+      </figure>
+      <ol class="timeline" role="list">
+        <li><span class="timeline__year">2013</span><h3>A canyon on Kickstarter</h3><p>A crowdfunded laser scan of Claustral Canyon, now exhibited at the Govetts Leap Visitor Centre.</p></li>
+        <li><span class="timeline__year">2021</span><h3>Machu Picchu, without tourists</h3><p>With the site closed, we directed photographers in Cusco remotely from Boston.</p></li>
+        <li><span class="timeline__year">2022</span><h3>Real Peru VR</h3><p>Huayna Picchu, Choquequirao and the Amazon, made with Cusco partners Tinkuy Travel and Doslados Studios.</p></li>
+        <li><span class="timeline__year">AIXR</span><h3>Shortlisted for VR Experience of the Year</h3><p>For “Getting Lost in Nature with Luke”.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="audience" aria-labelledby="audience-title">
+    <div class="wrap audience__grid">
+      <div>
+        <h2 id="audience-title" class="audience__title">Who we work with</h2>
+        <dl class="audience__list">
+          <div><dt>Partners and investors</dt><dd>Teams building the resilience economy who need people to feel what is at stake.</dd></div>
+          <div><dt>Healthcare and senior living</dt><dd>Calm, simple journeys into nature for people who can no longer travel to it.</dd></div>
+          <div><dt>Schools, universities and museums</dt><dd>Field trips to places no class could reach, and archaeological sites brought indoors.</dd></div>
+          <div><dt>Sustainability and policy leaders</dt><dd>A direct way to show decision-makers the places their choices protect.</dd></div>
+        </dl>
+      </div>
+      <div class="ways">
+        <figure><img src="../assets/img/visor-mandos.webp" alt="A VR headset with controllers" loading="lazy"><figcaption><strong>In a VR headset</strong>For one person at a time.</figcaption></figure>
+        <figure><img src="../assets/img/pantalla-mando.webp" alt="An HD screen showing Lost Eagle, with a game controller" loading="lazy"><figcaption><strong>On an HD screen with a controller</strong>For classrooms, conferences and groups.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq__grid">
+      <div>
+        <p class="label">Questions</p>
+        <h2 id="faq-title">What people ask us.</h2>
+      </div>
+      <div class="faq__list">
+        <details open><summary>What is Lost Eagle?</summary><p>Lost Eagle is a virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.</p></details>
+        <details><summary>Is it CGI?</summary><p>No. Nothing is faked and there is no CGI. Laser scanners, drones and cameras build organic 3D models of real places, and real photos and video are mapped onto them.</p></details>
+        <details><summary>How do people watch it?</summary><p>In a VR headset, one person at a time, or on an HD screen with a controller for classrooms, conferences and groups.</p></details>
+        <details><summary>Who is it for?</summary><p>Partners and investors in the resilience economy, healthcare and senior living, schools, universities and museums, and sustainability and policy leaders.</p></details>
+        <details><summary>Where have you captured?</summary><p>On three continents: Claustral Canyon in Australia; Horseshoe Bend and New Hampshire in the United States; and Machu Picchu, Choquequirao, Pisac and the Amazon in Peru, with Cusco partners Tinkuy Travel and Doslados Studios.</p></details>
+        <details><summary>How can we work together?</summary><p>Tell us about your organization and what you have in mind using the form below, and our team will reply by email.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <img class="contact__bg" src="../assets/img/new-hampshire-rio.webp" alt="" loading="lazy">
+    <div class="wrap contact__grid">
+      <div class="contact__intro">
+        <h2 id="contact-title">Bring a wild place to your people.</h2>
+        <p>Tell us who you are and what you have in mind, and our team will reply by email.</p>
+        <!-- REVISAR: correo comercial oficial (no lo pasaron todavía) -->
+        <p class="contact__mail">Prefer email? <a href="mailto:" data-falta>[commercial email]</a></p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-org">Organization</label><input id="f-org" name="organization" autocomplete="organization"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field">
+          <label for="f-topic">I'm interested in</label>
+          <select id="f-topic" name="topic">
+            <option>A partnership</option>
+            <option>Investing in Lost Eagle</option>
+            <option>A demo for my institution</option>
+            <option>A press inquiry</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field field--wide"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4" required></textarea></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form__end">
+          <button type="submit" class="btn">Send message <span aria-hidden="true" class="btn__arrow"></span></button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <img class="foot__logo" src="../assets/img/logo-blanco.png" alt="Lost Eagle" width="103" height="34">
+      <p class="foot__desc">A virtual reality nature studio creating immersive experiences that turn connection with nature into conservation.</p>
+      <div class="foot__social">
+        <span class="foot__h">Follow us</span>
+        <a href="https://www.instagram.com/losteaglestudios/" rel="noopener" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg></a>
+        <a href="https://www.facebook.com/Lost-Eagle-Studios-109590774133790/" rel="noopener" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.9-4.5 4.7V11H7v4h2.5v6h4v-6H17l.5-4h-4V9c0-.6.4-1 1-1z" class="fill"/></svg></a>
+        <!-- REVISAR: no encontramos el enlace del canal; por ahora va al video de su web -->
+        <a href="https://www.youtube.com/watch?v=OfYvU5jLFaA" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.2v5.6l4.8-2.8z" class="fill"/></svg></a>
+      </div>
+      <p class="foot__meta">Lost Eagle Studios LLC<br>Boston, Massachusetts<br><small>Earth imagery: NASA Visible Earth</small><br><a class="credito" href="https://wa.me/51955772244" rel="noopener" target="_blank">Website by Yachai</a></p>
+    </div>
+  </footer>
+
+</main>
+
+<script src="../assets/vendor/gsap.min.js" defer></script>
+<script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../assets/vendor/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script type="module" src="js/globo.js"></script>
+<script type="module" src="js/planeta.js"></script>
+</body>
+</html>
