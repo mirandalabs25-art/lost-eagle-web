@@ -4,11 +4,18 @@
 import sys, re, json, mimetypes, hashlib, concurrent.futures, urllib.request as u, urllib.error as e
 from pathlib import Path
 R = Path(sys.argv[1]).resolve(); B = R / 'beta'
+# --pagina=cuatro.html publica otra beta (por defecto tres.html); sus CSS y JS se leen de la propia página
+PAGINA = next((x.split('=', 1)[1] for x in sys.argv if x.startswith('--pagina=')), 'tres.html')
 textos = [B / 'tres.html', B / 'css/beta.css', R / 'assets/css/style.css', R / 'assets/vendor/lenis.css'] + \
          [B / 'js' / n for n in ['portada3.js', 'cinta.js', 'galeria.js', 'visor.js', 'globo3.js', 'tierra3.js', 'tierra.js', 'estrellas.js', 'main.js', 'ui.js']]
 EXT = r'(?:webp|jpg|jpeg|png|svg|gif|mp4|webm|js|mjs|css|json|woff2?|ttf|ico)'
 pat = re.compile(r'''["'(\s]([^"'()\s,]+?\.''' + EXT + r''')(?:\?[^"'()\s]*)?(?=["')\s,])''')
-archivos = {B / 'tres.html'}
+if PAGINA != 'tres.html':
+    _h = (B / PAGINA).read_text(encoding='utf8')
+    textos = [B / PAGINA, R / 'assets/css/style.css', R / 'assets/vendor/lenis.css'] + \
+             [B / m for m in re.findall(r'''(?:src|href)="((?:js|css)/[^"?]+)"''', _h)] + [B / 'js' / n for n in ['visor.js', 'estrellas.js', 'main.js', 'tierra.js', 'tierra3.js', 'portada3.js']]
+    textos = [t for t in dict.fromkeys(textos) if t.is_file()]
+archivos = {B / PAGINA}
 for t in textos:
     s = t.read_text(encoding='utf8')
     for m in pat.findall(s):
@@ -29,7 +36,7 @@ faltan = []
 for t in textos:
     if not t.is_file(): faltan.append(str(t))
 # fuera los archivos de trabajo que algún comentario pueda nombrar (generador, servidor local, este script)
-NO_SUBIR = {'beta/construir.js', 'beta/ver.js', 'beta/publicar-here-now.py'}
+NO_SUBIR = {'beta/construir.js', 'beta/construir4.js', 'beta/ver.js', 'beta/publicar-here-now.py'}
 archivos = {p for p in archivos if p.relative_to(R).as_posix() not in NO_SUBIR and p.suffix not in ('.py', '.md')}
 rel = {p.relative_to(R).as_posix(): p for p in archivos}
 # --raiz: la página va en el index del sitio (beta/X → X, beta/tres.html → index.html; assets/ queda igual:
@@ -37,7 +44,7 @@ rel = {p.relative_to(R).as_posix(): p for p in archivos}
 RAIZ = '--raiz' in sys.argv
 def destino(k):
     if not RAIZ: return k
-    if k == 'beta/tres.html': return 'index.html'
+    if k == 'beta/' + PAGINA: return 'index.html'
     return k[5:] if k.startswith('beta/') else k
 # --versionar: cada referencia a un archivo propio lleva ?v=<huella de su contenido>; así el navegador nunca mezcla
 #              archivos viejos guardados en caché con los nuevos (here.now guarda JS y CSS hasta 1 h + 24 h)
@@ -112,6 +119,6 @@ clave.parent.mkdir(exist_ok=True)
 clave.write_text(json.dumps({'siteUrl': j['siteUrl'], 'expiresAt': j.get('expiresAt') or (previo or {}).get('expiresAt'), 'claimToken': j.get('claimToken'), 'claimUrl': j.get('claimUrl') or (previo or {}).get('claimUrl')}), encoding='utf8')
 print('URL:', j['siteUrl'], '| en vivo:', fin.get('isLive'), '| vence:', j.get('expiresAt'))
 base = j['siteUrl'].rstrip('/') + '/'
-for n in [destino(x) for x in ['beta/tres.html', 'beta/js/cinta.js', 'beta/js/portada3.js', 'beta/css/beta.css', 'assets/css/style.css']]:
+for n in [destino(x) for x in ['beta/' + PAGINA, 'beta/css/beta.css', 'assets/css/style.css'] + [k for k in rel if k.startswith('beta/js/') and k.split('/')[-1][:5] in ('cinta', 'globo', 'porta')][:3]]:
     rem = req(base + n, 'GET', None, {'User-Agent': 'Mozilla/5.0'}, 60)
     print(' ', n, 'OK' if hashlib.sha256(rem).hexdigest() == hashlib.sha256(files[n]).hexdigest() else 'DIFERENTE')

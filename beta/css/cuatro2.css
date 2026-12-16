@@ -1,0 +1,14 @@
+/* Lost Eagle — Beta 4.2 (Rodrigo, 16/12): la portada sigue siendo la cascada de la Beta 4,
+   #places vuelve al planeta 3D de la Beta 3 (globo42.js) y la cinta lleva el título más chico
+   para que no quede pegado a las tarjetas. */
+.cinta4 h2 { font-size: clamp(1.6rem, 2.5vw, 2.5rem); margin-top: 12px; }
+.cinta4 .hero__head { top: clamp(48px, 7vh, 80px); }
+.cinta4__sub { margin-top: 8px; font-size: .9375rem; max-width: 52ch; }
+@media (max-width: 649px) { .cinta4 .hero__head { top: 56px; } .cinta4 h2 { font-size: 1.5rem; } .cinta4__sub { font-size: .875rem; } }
+.globe .place { min-height: 52svh; }
+.globe .place__txt .trail { margin-top: 14px; }
+.globe .lugares4__fin { margin-top: 32px; }
+.globe .place__txt p:last-of-type { margin-top: 8px; color: rgba(255,255,255,.84); }
+/* Why Lost Eagle → Use Cases: quedaban ~275 px vacíos entre las dos secciones */
+.why { padding-bottom: clamp(48px, 5vw, 72px); }
+.usos { padding-top: clamp(48px, 5vw, 72px); }

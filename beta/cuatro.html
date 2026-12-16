@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="tipo-marca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lost Eagle | Nature-based virtual reality experiences</title>
+<meta name="robots" content="noindex, nofollow">
+<script>try{if(sessionStorage.getItem("le-intro4")||matchMedia("(prefers-reduced-motion: reduce)").matches||/[?&](captura|sinintro)/.test(location.search))document.documentElement.classList.add("sin-intro");else{document.documentElement.classList.add("presentando");setTimeout(function(){var r=document.documentElement;if(r.classList.contains("presentando")){r.classList.remove("presentando");r.classList.add("entrando")}},16000)}}catch(e){}</script>
+<meta name="description" content="We capture extraordinary real places and transform them into immersive virtual reality experiences.">
+<!-- REVISAR: canonical y og:url cuando esté el dominio final -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="We create the world’s best nature-based virtual reality experiences.">
+<meta property="og:description" content="We capture extraordinary real places and transform them into immersive virtual reality experiences.">
+<meta property="og:image" content="media/portada/cascada-16x9.webp">
+<link rel="icon" href="../assets/img/logo-pie.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Tipografía de la marca (verificada 15/12/2026 en su kit de Adobe cnf2sak y en lost-eagle.com archivada): títulos Futura PT, párrafos Trade Gothic Next.
+     REVISAR: al publicar en su dominio, agregar su kit (<link rel="stylesheet" href="https://use.typekit.net/cnf2sak.css">) y se usan las originales.
+     Mientras tanto: Jost (equivalente libre de Futura) y Sofia Sans (la libre más parecida a Trade Gothic Next). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Sofia+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/vendor/lenis.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="css/beta.css">
+<link rel="stylesheet" href="css/cuatro.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Lost Eagle Studios","legalName":"Lost Eagle Studios LLC","description":"We capture extraordinary real places and transform them into immersive virtual reality experiences.","url":"https://lost-eagle.com","logo":"https://lost-eagle.com/wp-content/uploads/2020/06/footer-logo.png","slogan":"Experience the Planet. Protect What Matters.","founder":{"@type":"Person","name":"Luke Farrer"},"address":{"@type":"PostalAddress","addressLocality":"Boston","addressRegion":"MA","addressCountry":"US"},"sameAs":["https://www.instagram.com/losteaglestudios/","https://www.facebook.com/Lost-Eagle-Studios-109590774133790/"]}</script>
+</head>
+<body>
+<a class="skip" href="#contact">Skip to contact form</a>
+
+<header class="top" id="top-bar">
+  <a class="brand" href="#inicio"><img src="../assets/img/logo-blanco.png" width="103" height="34" alt="Lost Eagle"></a>
+  <nav class="top__links" aria-label="Main">
+    <a href="#lugares">Experiences</a>
+    <a href="#why">Why Lost Eagle</a>
+    <a href="#use-cases">Use Cases</a>
+    <a href="#process">How We Create</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Work With Us</a>
+  </nav>
+  <a class="btn top__cta" href="#contact" data-cta="talk">Talk to Our Team</a>
+  <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="#lugares">Experiences</a>
+    <a href="#why">Why Lost Eagle</a>
+    <a href="#use-cases">Use Cases</a>
+    <a href="#process">How We Create</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Work With Us</a>
+  <a class="btn" href="#contact" data-cta="talk">Talk to Our Team</a>
+</nav>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<!-- Intro (Google Flow, referencial): la cámara entra en el lente del visor; por el lente aparece el planeta de la portada. Solo la primera vez de la sesión. -->
+<div class="intro3" data-modo="video">
+  <video muted playsinline preload="auto" aria-hidden="true"></video>
+  <button class="intro3__saltar" type="button">Skip intro</button>
+</div>
+<!-- Presentación (Rodrigo 15/12): logo y la frase de la portada de su presentación. Aparece cuando el lente se abre al planeta,
+     en el vacío a la izquierda del planeta, y después da paso a la entrada de la web. Sin contadores ni puntos. -->
+<div class="presenta3" aria-hidden="true">
+  <img class="presenta3__logo" src="media/marca/logo-blanco-hd.png" alt="" width="900" height="276">
+  <p class="presenta3__frase"><span style="--i:0">We</span> <span style="--i:1">create</span> <b><span style="--i:2">the</span> <span style="--i:3">world’s</span> <span style="--i:4">best</span></b><br> <span style="--i:5">nature-based</span> <span style="--i:6">virtual</span> <span style="--i:7">reality</span><br> <span style="--i:8">experiences.</span></p>
+</div>
+<script>if(!document.documentElement.classList.contains("sin-intro")){var v=document.querySelector(".intro3 video");v.poster="media/flow/lente-16x9.webp";v.src="media/flow/lente-a-planeta.mp4";}</script>
+
+<!-- Portada: cascada real de Costa Rica (captura de Lost Eagle), vertical en celular -->
+<div class="hero hero--flow hero--cascada" id="inicio">
+  <div class="hc__media">
+    <picture>
+      <source media="(max-aspect-ratio: 3/5)" srcset="media/portada/cascada-9x16.webp">
+      <img class="hc__poster" src="media/portada/cascada-16x9.webp" width="1600" height="900" alt="A waterfall in Costa Rica" fetchpriority="high">
+    </picture>
+    <video class="hc__video" muted loop playsinline preload="none" aria-hidden="true" data-src="media/costa-rica.mp4" data-src-movil="media/portada/cascada-9x16.mp4"></video>
+  </div>
+  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="hero__ui">
+    <div class="hero__copy">
+      <h1><span class="line"><span>We create the world’s best</span></span><span class="line line--green"><span>nature-based virtual reality experiences.</span></span></h1>
+      <p class="hero__desc">We capture extraordinary real places and transform them into immersive virtual reality experiences.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#contact" data-cta="talk">Talk to Our Team</a>
+        <a class="trail trail--light" href="#lugares"><span>Explore Experiences</span></a>
+      </div>
+    </div>
+    <div class="hero__foot">
+      <p class="hero__lugar">Filmed in Costa Rica</p>
+      <a class="hero__scroll" href="#what">Scroll</a>
+    </div>
+  </div>
+</div>
+<div class="hero-space" aria-hidden="true"></div>
+
+<section class="what" id="what" aria-labelledby="what-title">
+  <div class="wrap what__grid">
+    <div class="what__text">
+      <p class="label">What we create</p>
+      <h2 id="what-title">Extraordinary real places. New perspectives.</h2>
+      <p>Every Lost Eagle experience begins in a real place. We explore and capture extraordinary natural environments, then combine immersive technology and storytelling to bring them to life.</p>
+    </div>
+    <figure class="what__foto">
+      <img src="../assets/img/perolniyoc.webp" width="900" height="548" alt="Perolniyoc waterfall in the Sacred Valley" loading="lazy">
+      <figcaption>Perolniyoc · Sacred Valley, Peru</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Cinta de lugares: misma estructura de la Beta 3, fondo de curvas de nivel en vez del humo -->
+<section class="cinta3 cinta4 hero--cinta" id="lugares" data-cinta aria-labelledby="lugares-title">
+  <img class="hero__fallback" src="media/cinta/costa-rica.jpg" alt="" aria-hidden="true" loading="lazy">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="hero__ui">
+    <div class="hero__head">
+      <button type="button" class="placa" data-galeria aria-haspopup="dialog"><span class="placa__tabla">Real places</span><span class="placa__tabla">No CGI</span><span class="placa__ver">Watch</span></button>
+      <h2 id="lugares-title">Experience real places differently.</h2>
+      <p class="cinta4__sub">Explore a selection of real environments captured by the Lost Eagle team.</p>
+    </div>
+    <div class="hud" aria-live="off">
+      <p class="hud__now"><span class="hud__count">01 / 08</span><strong class="hud__name">Costa Rica</strong><span class="hud__where">Central America</span></p>
+      <div class="hud__arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Previous place"><span></span></button><button class="arrow arrow--next" type="button" data-dir="1" aria-label="Next place"><span></span></button></div>
+    </div>
+  </div>
+  <ul class="sr-only"><li>Costa Rica</li><li>Borneo</li><li>Horseshoe Bend</li><li>Zion</li><li>Palcoyo</li><li>New Hampshire</li><li>Flores</li><li>California beach</li></ul>
+</section>
+
+<main class="content" id="main">
+  <section class="lugares4" id="places" aria-labelledby="places-title">
+    <div class="lugares4__media" aria-hidden="true">
+      <div class="lugares4__pegado">
+        <picture>
+          <source media="(max-aspect-ratio: 3/5)" srcset="media/portada/cascada-9x16.webp">
+          <img src="media/lugares/cascada-4x5.webp" width="720" height="900" alt="" loading="lazy">
+        </picture>
+        <video muted loop playsinline preload="none" data-src="media/lugares/cascada-4x5.mp4" data-src-movil="media/portada/cascada-9x16.mp4"></video>
+      </div>
+    </div>
+    <div class="lugares4__cuerpo">
+      <div class="lugares4__head">
+        <p class="label">Experiences</p>
+        <h2 id="places-title">Experience the world we thought we’d lost.</h2>
+      </div>
+      <ol class="lugares4__lista">
+        <li class="lugar4">
+          <img src="../assets/img/claustral-canyon.webp" width="2000" height="1336" alt="Light falling into Claustral Canyon" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Blue Mountains, Australia</p>
+            <h3>Claustral Canyon</h3>
+            <p>Our first laser scan, funded on Kickstarter in 2013 and now exhibited at the Govetts Leap Visitor Centre.</p>
+            <button type="button" class="trail" data-abrir="claustral"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/horseshoe-bend.webp" width="2000" height="1124" alt="Horseshoe Bend seen from the air" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Arizona, United States</p>
+            <h3>Horseshoe Bend</h3>
+            <p>The Colorado River’s great bend, captured from the air.</p>
+            <button type="button" class="trail" data-abrir="horseshoe"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/new-hampshire-rio.webp" width="2000" height="1126" alt="A misty river in a New Hampshire forest" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">New Hampshire, United States</p>
+            <h3>Getting Lost in Nature with Luke</h3>
+            <p>Shortlisted by AIXR for VR Experience of the Year.</p>
+            <button type="button" class="trail" data-abrir="new-hampshire"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/flume-gorge.webp" width="1200" height="800" alt="Flume Gorge in winter" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">New Hampshire, United States</p>
+            <h3>Flume Gorge in Winter</h3>
+            <p>A narrow granite gorge in the White Mountains, under snow.</p>
+            <button type="button" class="trail" data-abrir="flume"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/machu-picchu-templo-del-sol.webp" width="2000" height="1334" alt="The Temple of the Sun at Machu Picchu" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Cusco, Peru</p>
+            <h3>Machu Picchu</h3>
+            <p>Filmed without tourists in 2021, directed remotely from Boston.</p>
+            <button type="button" class="trail" data-abrir="machu-picchu"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/choquequirao.webp" width="884" height="590" alt="Stone walls of Choquequirao" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Cusco, Peru</p>
+            <h3>Choquequirao</h3>
+            <p>The hidden Machu Picchu, four days away on foot.</p>
+            <button type="button" class="trail" data-abrir="choquequirao"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/pisac.webp" width="900" height="473" alt="Inca terraces of Pisac" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Sacred Valley, Peru</p>
+            <h3>Pisac</h3>
+            <p>Inca terraces above the Sacred Valley.</p>
+            <button type="button" class="trail" data-abrir="pisac"><span>View Experience</span></button>
+          </div>
+        </li>
+        <li class="lugar4">
+          <img src="../assets/img/amazonia.webp" width="1320" height="980" alt="Flooded forest in the Peruvian Amazon" loading="lazy">
+          <div class="lugar4__txt">
+            <p class="lugar4__donde">Peru</p>
+            <h3>The Amazon</h3>
+            <p>Flooded forest, seen from above the canopy.</p>
+            <button type="button" class="trail" data-abrir="amazon"><span>View Experience</span></button>
+          </div>
+        </li>
+      </ol>
+      <div class="lugares4__fin"><a class="btn btn--alt" href="#contact" data-cta="demo">Request a Demo</a></div>
+    </div>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 class="label" id="why-title">Why Lost Eagle</h2>
+      <ul class="why__lista">
+        <li><img src="../assets/img/canon-musgo.webp" width="1920" height="1080" alt="Moss-covered canyon walls" loading="lazy"><h3>Real places</h3><p>Every experience starts in a real environment captured in the field.</p></li>
+        <li><img src="../assets/img/aguila-niebla.webp" width="1920" height="700" alt="An eagle flying over misty cliffs" loading="lazy"><h3>Sense of presence</h3><p>Depth, scale, movement and sound work together to create the feeling of being there.</p></li>
+        <li><img src="../assets/img/camara-360.webp" width="1600" height="844" alt="" loading="lazy"><h3>Immersive technology</h3><p>Advanced capture and 3D technology help preserve what makes each place feel alive.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="usos" id="use-cases" aria-labelledby="usos-title">
+    <div class="wrap">
+      <p class="label">Use cases</p>
+      <h2 id="usos-title">Immersive experiences built for real-world use.</h2>
+      <p class="usos__intro">Lost Eagle experiences can be licensed, integrated or custom-built for organizations that want to bring extraordinary real places to their audiences.</p>
+      <ul class="usos__lista">
+        <li><h3>Tourism &amp; hospitality</h3><p>Destination previews, guest experiences, lounges and visitor experiences.</p></li>
+        <li><h3>Events &amp; exhibitions</h3><p>Immersive demos, installations, conferences and exhibitions.</p></li>
+        <li><h3>Museums &amp; education</h3><p>Bring natural and hard-to-reach environments into museums, classrooms and learning spaces.</p></li>
+        <li><h3>Conservation &amp; nature</h3><p>Immersive storytelling, education and audience engagement around real places.</p></li>
+        <li><h3>Brands &amp; organizations</h3><p>Custom experiences built around an audience, campaign, location or business objective.</p></li>
+        <li><h3>XR &amp; technology partners</h3><p>Content licensing, distribution and platform collaborations.</p></li>
+      </ul>
+      <!-- REVISAR: texto del uso secundario (sin claims clínicos) -->
+      <p class="usos__extra">Also: health &amp; wellbeing.</p>
+    </div>
+    <div class="oferta">
+      <div class="wrap oferta__grid">
+        <p class="label label--light">Ways to work with us</p>
+        <ul class="oferta__lista">
+          <li>License an experience</li>
+          <li>Create a custom experience</li>
+          <li>Partner with Lost Eagle</li>
+        </ul>
+        <!-- REVISAR: qué se licencia y qué es custom -->
+        <a class="btn btn--claro" href="#contact" data-cta="talk">Talk to Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-title">
+    <div class="process__media" aria-hidden="true">
+      <img class="is-on" src="../assets/img/equipo-claustral.webp" width="820" height="500" alt="" loading="lazy">
+      <img src="../assets/img/equipo-captura.webp" width="900" height="708" alt="" loading="lazy">
+      <img src="../assets/img/visor-mandos.webp" width="460" height="376" alt="" loading="lazy">
+    </div>
+    <div class="process__body">
+      <p class="label">How we create</p>
+      <h2 id="process-title">From real places to immersive experiences.</h2>
+      <ol class="steps">
+        <li class="step is-on" data-step="0"><span class="step__n">1</span><h3>Explore &amp; capture</h3><p>We travel to real locations and capture them in the field.</p></li>
+        <li class="step" data-step="1"><span class="step__n">2</span><h3>Build the experience</h3><p>We transform real-world capture into immersive 3D environments.</p></li>
+        <li class="step" data-step="2"><span class="step__n">3</span><h3>Deliver</h3><p>Experiences are adapted for the right immersive format and audience.</p></li>
+      </ol>
+      <div class="formatos">
+        <p><strong>VR headset</strong> One person at a time.</p>
+        <p><strong>HD screen with a controller</strong> Classrooms, conferences and groups.</p>
+        <!-- REVISAR: dispositivos (validación del Word) -->
+        <p class="formatos__nota">Platforms: Meta Quest and, where applicable, Apple Vision Pro.</p>
+      </div>
+      <a class="btn btn--alt" href="#contact" data-cta="demo">Request a Demo</a>
+    </div>
+  </section>
+
+  <section class="story4" id="story" aria-labelledby="story-title">
+    <img class="story4__img" src="../assets/img/machu-picchu-amplia.webp" width="2000" height="1054" alt="Machu Picchu under the clouds, from a Lost Eagle capture" loading="lazy">
+    <div class="wrap story4__txt">
+      <p class="label label--light">Our story</p>
+      <h2 id="story-title">Experience. Care. Protect.</h2>
+      <p>We believe experiencing a place can spark curiosity, wonder and a deeper connection with the natural world.</p>
+      <p class="story4__lema">Experience the planet. Protect what matters.</p>
+    </div>
+  </section>
+
+  <section class="prueba" id="proof" aria-labelledby="proof-title">
+    <div class="wrap prueba__grid">
+      <!-- REVISAR: año de inicio (2013 Kickstarter de Claustral o 2014) -->
+      <h2 id="proof-title">More than a decade evolving alongside immersive technology.</h2>
+      <figure class="prueba__cita">
+        <blockquote><p>“I’m not exaggerating when I say it felt like I was really there.”</p></blockquote>
+        <!-- REVISAR: atribución del testimonio -->
+        <figcaption data-falta>[Attribution to confirm]</figcaption>
+      </figure>
+    </div>
+    <div class="wrap cierre">
+      <h2>Bring an extraordinary place to your audience.</h2>
+      <div class="cierre__acciones">
+        <a class="btn" href="#contact" data-cta="talk">Talk to Our Team</a>
+        <a class="btn btn--alt" href="#contact" data-cta="demo">Request a Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <img class="contact__bg" src="../assets/img/new-hampshire-rio.webp" alt="" loading="lazy">
+    <div class="wrap contact__grid">
+      <div class="contact__intro">
+        <p class="label label--light">Work with us</p>
+        <h2 id="contact-title">Let’s create an immersive experience together.</h2>
+        <p>Tell us about your organization and what you would like to create.</p>
+        <!-- REVISAR: correo comercial -->
+        <p class="contact__mail">Prefer email? <a href="mailto:" data-falta>[commercial email]</a></p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-org">Company / Organization</label><input id="f-org" name="organization" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" autocomplete="country-name"></div>
+        <div class="field field--wide"><label for="f-topic">I’m interested in</label><select id="f-topic" name="interest"><option value="">Choose one</option><option>Licensing an experience</option><option>Custom experience</option><option>Events</option><option>Tourism &amp; Hospitality</option><option>Museums &amp; Education</option><option>Conservation</option><option>XR &amp; Technology</option><option>Other</option></select></div>
+        <div class="field field--wide"><label for="f-msg">Tell us about your project</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="cta">
+        <div class="form__end">
+          <button class="btn" type="submit">Talk to Our Team</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <img class="foot__logo" src="../assets/img/logo-blanco.png" width="205" height="68" alt="Lost Eagle" loading="lazy">
+    <p class="foot__desc">We capture extraordinary real places and transform them into immersive virtual reality experiences.</p>
+    <div class="foot__social">
+        <span class="foot__h">Follow us</span>
+        <a href="https://www.instagram.com/losteaglestudios/" rel="noopener" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg></a>
+        <a href="https://www.facebook.com/Lost-Eagle-Studios-109590774133790/" rel="noopener" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.9-4.5 4.7V11H7v4h2.5v6h4v-6H17l.5-4h-4V9c0-.6.4-1 1-1z" class="fill"/></svg></a>
+        <!-- REVISAR: no encontramos el enlace del canal; por ahora va al video de su web -->
+        <a href="https://www.youtube.com/watch?v=OfYvU5jLFaA" rel="noopener" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.2v5.6l4.8-2.8z" class="fill"/></svg></a>
+      </div>
+    <p class="foot__meta">Lost Eagle Studios LLC<br>Boston, Massachusetts<br><!-- REVISAR: correo y teléfono comerciales --><span data-falta>[commercial email]</span><br><span data-falta>[phone]</span><br><a class="credito" href="https://wa.me/51955772244" rel="noopener" target="_blank">Website by Yachai</a></p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/lenis.min.js" defer></script>
+<script src="js/cuatro.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script type="module" src="js/portada4.js" async></script>
+<script type="module" src="js/cinta4.js"></script>
+<script type="module" src="js/galeria.js"></script>
+<script type="application/json" id="galeria-datos">[{"id":"costa-rica","name":"Costa Rica","where":"Central America","video":"media/costa-rica.mp4","poster":"media/costa-rica.jpg"},{"id":"borneo","name":"Borneo","where":"Southeast Asia","video":"media/borneo.mp4","poster":"media/borneo.jpg"},{"id":"horseshoe","name":"Horseshoe Bend","where":"Arizona, United States","poster":"../assets/img/horseshoe-bend.webp"},{"id":"zion","name":"Zion","where":"Utah, United States","video":"media/zion.mp4","poster":"media/zion.jpg"},{"id":"palcoyo","name":"Palcoyo","where":"Cusco, Peru · to confirm","video":"media/palcoyo.mp4","poster":"media/palcoyo.jpg"},{"id":"new-hampshire","name":"New Hampshire","where":"United States","poster":"../assets/img/new-hampshire-rio.webp"},{"id":"flores","name":"Flores","where":"To confirm","video":"media/flores.mp4","poster":"media/flores.jpg"},{"id":"california","name":"California beach","where":"California, United States","video":"media/california-beach.mp4","poster":"media/california-beach.jpg"},{"id":"claustral","name":"Claustral Canyon","where":"Blue Mountains, Australia","poster":"../assets/img/claustral-canyon.webp"},{"id":"flume","name":"Flume Gorge in Winter","where":"New Hampshire, United States","poster":"../assets/img/flume-gorge.webp"},{"id":"machu-picchu","name":"Machu Picchu","where":"Cusco, Peru","poster":"../assets/img/machu-picchu-templo-del-sol.webp"},{"id":"choquequirao","name":"Choquequirao","where":"Cusco, Peru","poster":"../assets/img/choquequirao.webp"},{"id":"pisac","name":"Pisac","where":"Sacred Valley, Peru","poster":"../assets/img/pisac.webp"},{"id":"amazon","name":"The Amazon","where":"Peru","poster":"../assets/img/amazonia.webp"}]</script>
+</body>
+</html>
